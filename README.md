@@ -19,6 +19,6 @@
 </p>
 
 ### 📫 Reach me
-- Email: you@example.com
-- LinkedIn: [your profile](https://linkedin.com/in/yourname)
-- Website: [yoursite.com](https://yoursite.com)
+- Email: venkatasanthosh.kattamuri2007@gmail.com
+- LinkedIn: https://www.linkedin.com/in/kattamuri-venkata-santhosh-a319b5371?utm_source=share_via&utm_content=profile&utm_medium=member_android
+

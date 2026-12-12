@@ -1,16 +1,24 @@
-## Hi there 👋
+<h1 align="center">Hi, Santhosh Kattamuri 👋</h1>
 
-<!--
-**SanthoshKattamuri/SanthoshKattamuri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&width=500&lines=Developer;Designer;Always+learning" alt="Typing intro" />
+</p>
 
-Here are some ideas to get you started:
+### 🚀 What I'm working on
+- Building YOUR PROJECT
+- Learning YOUR TOPIC
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### 📊 My GitHub stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical" alt="Stats" />
+</p>
+
+### 📫 Reach me
+- Email: you@example.com
+- LinkedIn: [your profile](https://linkedin.com/in/yourname)
+- Website: [yoursite.com](https://yoursite.com)
